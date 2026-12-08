@@ -42,13 +42,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bagas1310&theme=tokyonight&hide_border=true&fire=61DAFB&ring=61DAFB" alt="GitHub Streak" />
-</p>
-
----
 
 ### 📫 Connect with Me
 
