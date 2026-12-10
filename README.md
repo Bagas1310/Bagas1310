@@ -1,56 +1,90 @@
-<h1 align="center">Hi there, I'm Bagas 👋</h1>
-<h3 align="center">A passionate Frontend Developer & UI Enthusiast</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=61DAFB&center=true&vcenter=true&width=500&lines=Building+Responsive+%26+Interactive+Webs;React+%7C+Tailwind+CSS+%7C+JavaScript;Crafting+Clean+UI%2FUX+Experiences" alt="Typing SVG" />
-</p>
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:6D28D9&text=BAGAS%20RAMADHAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Frontend%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 
-### 🚀 About Me
+<br/>
 
-- 💻 I specialize in **Frontend Web Development** with a focus on modern JavaScript frameworks.
-- 🎨 Passionate about crafting clean UI, responsive layouts, and smooth user experiences.
-- 🛠️ Currently honing my skills in **React, TypeScript, and modern styling tools**.
-- 🌐 Portfolio: https://bagas-ramadhan.vercel.app/
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=550&lines=Building+Modern+Web+Experiences;Creating+Responsive+User+Interfaces;Exploring+Full-Stack+Development" />
 
----
+<br/><br/>
 
-### 🛠️ Tech Stack & Tools
+<a href="https://bagas-ramadhan.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/bagasramadhan-dev/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<p align="center">
-  <strong>Frontend & Styling</strong><br><br>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
-</p>
-
-<p align="center">
-  <strong>Tools & Environment</strong><br><br>
-  <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D7?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-</p>
+</div>
 
 ---
 
+## 👨‍💻 About Me
 
-### 📫 Connect with Me
+Hello! I'm **Bagas Ramadhan**, a developer passionate about building modern digital experiences and solving problems through technology.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/bagasramadhan-dev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:bagasramadhan132006@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+I'm an Information Systems student interested in full-stack development, frontend engineering, and cybersecurity.
+
+- 💻 Building responsive and interactive web applications.
+- 🎨 Passionate about modern UI/UX and clean interface design.
+- ⚡ Exploring modern JavaScript frameworks.
+- 🔐 Interested in cybersecurity and software development.
+- 🚀 Always learning and improving my development skills.
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend Development**
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,redux&theme=dark" />
+</div>
+
+**Tools & Environment**
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux&theme=dark" />
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bagas1310&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagas1310&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Bagas1310&hide_border=true&background=0D1117&ring=58A6FF&fire=8B5CF6&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=888888" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/Bagas1310">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/bagasramadhan-dev/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:bagasramadhan132006@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://bagas-ramadhan.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:0F172A&height=100&section=footer" width="100%"/>
+
+</div>
