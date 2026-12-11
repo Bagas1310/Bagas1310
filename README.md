@@ -54,13 +54,7 @@ I'm an Information Systems student interested in full-stack development, fronten
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Bagas1310&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagas1310&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Bagas1310&hide_border=true&background=0D1117&ring=58A6FF&fire=8B5CF6&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=888888" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Bagas1310&hide_border=true&background=0D1117&ring=58A6FF&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=9BA3B4&nums=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF" />
 
 </div>
 
