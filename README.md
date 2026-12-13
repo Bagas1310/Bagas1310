@@ -50,15 +50,6 @@ I'm an Information Systems student interested in full-stack development, fronten
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Bagas1310&hide_border=true&background=0D1117&ring=58A6FF&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=E6EDF3&dates=9BA3B4&nums=FFFFFF&sideNums=FFFFFF&currStreakNum=FFFFFF" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
