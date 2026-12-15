@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:6D28D9&text=BAGAS%20RAMADHAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Frontend%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:1E3A8A,100:6D28D9&text=BAGAS%20RAMADHAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Flutter%20Developer&descAlignY=58&descSize=16" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=550&lines=Building+Modern+Web+Experiences;Creating+Responsive+User+Interfaces;Exploring+Full-Stack+Development" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=550&lines=Crafting+Modern+Web+Experiences;Building+Cross-Platform+Mobile+Apps;Designing+Clean+and+Responsive+Interfaces" />
 
 <br/><br/>
 
@@ -22,34 +22,31 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Bagas Ramadhan**, a developer passionate about building modern digital experiences and solving problems through technology.
+Hello! I'm **Bagas Ramadhan**, a Frontend Developer and Flutter Mobile Developer passionate about creating modern, intuitive, and high-quality digital experiences.
 
-I'm an Information Systems student interested in full-stack development, frontend engineering, and cybersecurity.
+I'm an Information Systems student focused on frontend engineering and cross-platform mobile application development.
 
-- 💻 Building responsive and interactive web applications.
-- 🎨 Passionate about modern UI/UX and clean interface design.
-- ⚡ Exploring modern JavaScript frameworks.
-- 🔐 Interested in cybersecurity and software development.
-- 🚀 Always learning and improving my development skills.
+- 🌐 Developing modern, responsive, and interactive web interfaces.
+- 📱 Building cross-platform mobile applications with Flutter.
+- 🎨 Focused on clean UI/UX and user-centered design.
+- ⚡ Exploring modern frontend technologies and mobile development.
+- 🚀 Continuously improving my skills to build better digital products.
 
 ---
 
-## 🛠️ Tech Stack
-
-**Frontend Development**
+## 💻 Frontend Development
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite,redux&theme=dark" />
 </div>
 
-**Tools & Environment**
+## 📱 Mobile Development
 
 <div align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,linux&theme=dark" />
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
 </div>
 
 ---
-
 
 ## 🤝 Let's Connect
 
