@@ -102,8 +102,6 @@ A digital website service concept focused on creating websites for personal need
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bagas1310&layout=compact&theme=tokyonight&hide_border=true" />
-
 <br/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=Bagas1310&theme=tokyonight&hide_border=true" />
